@@ -38,6 +38,16 @@ My research focuses on the **reliable reuse of learned robot skills**. Every lea
 
 Authors marked with * contributed equally.
 
+### RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving
+
+Jingxiang Guo*, Jiaqi Bai*, Weize Li*, Yujie Zang*, Haoyuan Deng, Haichao Liu, Puming Jiang, Huang Huang, Peiqi Yu, Zihan Ding, Quanyi Li, Zeyi Li, Jiayi Li, Yanzhe Chen, Yiyuan Pan, Shangtao Li, Siyuan Cen, Haoyi Duan, Chen Gao, Jindou Jia, Jiachen Li, Zhigen Zhao, Kaixin Li, Kevin Qinghong Lin, Kevin Yuchen Ma, Anxing Xiao, Cunjun Yu, Kaiyuan Chen, Yongxi Lai, Shuangyu Xie, Xiaopan Zhang, Haoyu Zhao, Uksang Yoo, Zehao Wang, Yuhang Zheng, Xinyue Zhu, Kaichen Zhou, Zhenyu Wei, Mike Zheng Shou, Ziwei Wang, Yan Wu, Mingyu Ding, Zhuo Xu, Jiachen Li, Yilun Du, Yuke Zhu, Jiajun Wu, David Hsu, Ken Goldberg, Jianfei Yang, Shuicheng Yan. arXiv.
+
+A taxonomy of agentic robotics around three roles for agents, as actor, infrastructure, and evolver, with an open platform for studying them.
+
+Links: [arXiv](https://arxiv.org/abs/2611.39431)
+
+Abstract: Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified account of what agents decide and how their decisions affect robot performance. We introduce a taxonomy organized around three complementary roles: Agent as Actor, which directs robot behavior; Agent as Infrastructure, which constructs resources and directs development workflows; and Agent as Evolver, which revises and retains system changes through feedback. We synthesize the design trade-offs across these roles by examining observation access, action authority, and what execution can reuse. Moving model computation into development changes the balance between online adaptation and preparation cost, while the value of retained programs, memories, and components depends on how they affect later runs. We introduce RoboAgentLab, an open research platform that records robot execution, memory reuse, and feedback-informed software revision. We identify future directions in efficient agentic decision-making, reliable evaluation of retained improvements, and training agents to continue robotics research.
+
 ### Towards Human-Centered Safety in Vision-Language-Action Robot Control: A Survey and Outlook
 
 Nhat Chung, Toan Nguyen, Tianrun Hu, Yun Xing, Puming Jiang, Tuan-Anh Vu, Bohao Qu, Yedi Zhang, Yue Cao, Jie Zhang, Qing Guo, Yue Wang, Ming-Ming Cheng, Jin Song Dong, Cheston Tan, Harold Soh, David Hsu, Daniel Seita, Ivor Tsang. Preprints.org.
