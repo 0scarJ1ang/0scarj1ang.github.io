@@ -82,8 +82,20 @@ Abstract: Inference-time guidance is essential for steering generative robot pol
 
 I am committed to helping students build a strong conceptual foundation through clear explanations and constructive feedback. I aim to create a supportive learning environment that encourages questions, critical thinking, and connections between theory and practice.
 
-- **CS3264 Foundations of Machine Learning**: Teaching Assistant, 2026–2027. Foundations of machine learning, covering core theory and algorithms, supervised and unsupervised learning, and practical methods for learning from data.
-- **CS5340 Uncertainty Modelling in AI**: Teaching Assistant, 2025–2026. Reasoning under uncertainty with probabilistic graphical models, covering Bayesian and Markov networks, conditional independence, inference, and learning from data.
+- **CS3264 Foundations of Machine Learning**: Teaching Assistant, 2026–2027. Led weekly tutorials on core machine learning theory and algorithms, preparing step-by-step supplementary notes and connecting foundational concepts to current methods.
+
+Selected feedback (100% positive overall rating):
+
+> “Oscar is one of the best TAs I have ever met. […] He is always trying to help us understand the materials better by providing us with additional notes, which I found very useful.”
+
+> “He can explain the intuition behind difficult math and make abstract concept[s] feel concrete.”
+
+- **CS5340 Uncertainty Modelling in AI**: Teaching Assistant, 2025–2026. Led weekly tutorials on probabilistic graphical models, covering Bayesian and Markov networks, conditional independence, inference, and learning from data, and answered student questions on the course forum.
+
+Selected feedback:
+
+> “The TA provides helpful and timely feedback.” · “Very committed in teaching.”
+
 
 ## CV
 
