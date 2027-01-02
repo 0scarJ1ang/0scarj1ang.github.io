@@ -29,11 +29,6 @@ My research focuses on the **reliable reuse of learned robot skills**. Every lea
 - **Expanding the Skill Boundary**: A policy is trained once, but new objectives and constraints keep arriving. How can we widen where it works, both by shaping what it learns and by steering it at deployment?
 - **Understanding the Skill Boundary**: A skill's name says little about where it succeeds. How can we predict where a learned policy works, and state it in a form that planners and agents can use to invoke and compose it correctly?
 
-## News
-
-- 2026-4: Our work GSSIP has been accepted to R:SS 2026. I will present the work orally in Sydney! 🎉
-- 2024-8: Starting my PhD at the National University of Singapore
-
 ## Publications
 
 Authors marked with * contributed equally.
